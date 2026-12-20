@@ -30,7 +30,21 @@ Ten language models answered the same 300 multiple-choice questions twice: once 
 
 Question stems, answer options, answer explanations, the models' full replies and the text of retrieved passages are not included. The questions come from a subscription question bank (American Academy of Pediatrics PREP Self-Assessment), and the passages from copyrighted reference texts. Questions are identified only by a study number and the question bank edition. Source documents are identified by number. The paper's Multimedia Appendix 3 lists the corpus.
 
-The original analysis scripts use private files. The figure script uses only public answer records.
+The original scripts in `code/audit.py` and `code/analyze.py` use private study files. The following scripts use only public records.
+
+## Reproduce Table 3
+
+From the repository root, run `python3 code/verify.py` with Python 3.9 or later. No additional packages, model calls or question bank access are required. The script checks the counts and writes [Table 3](results/table3.csv) and [all 293 discordant pairs](results/discordant_pairs.csv).
+
+The [rater instructions](prompts/rater-instructions.md) describe the November audit. In [passage_audit.csv](data/passage_audit.csv), `supported_other_letter` is the single nonkeyed letter recorded in the original rating field `supports_other`. A blank means none was recorded. Only primary ratings determine Table 3. The 60 second ratings measure agreement.
+
+Pair the August answers by model and question ID. Of 348 changes in selected letter, 55 remained incorrect in both conditions. Table 3 includes the 293 changes in correctness.
+
+* **Correct to incorrect.** The audit recorded an alternative for 80 of 160 pairs. For 63, the nonblank letter matched the model’s retrieval answer. This match takes priority over sufficiency. Of the 97 other pairs, 59 had insufficient and 38 had sufficient reconstructed passages.
+* **Incorrect to correct.** For 79 of 133 pairs, the set was sufficient and at least one passage supported the key. The other 54 pairs did not meet both conditions.
+* **Matched documents.** Compare the ordered list of document IDs, including repetitions, against [the November retrieval](data/retrieval_november_2026.csv). Of 3000 pairs, 2435 matched, including 136 correct-to-incorrect changes and 96 incorrect-to-correct changes.
+
+This reproduces how the recorded ratings were applied. Independent reassessment of the ratings requires the underlying question and passage text. Matching document IDs cannot establish that the same passages appeared in August or that they caused a change in correctness.
 
 ## Reproduce Figures 1–3
 

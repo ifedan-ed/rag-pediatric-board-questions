@@ -1,0 +1,294 @@
+model,qid,change,direct,retrieval,supported_other_letter,option_match,sufficient,supports_key,ordered_documents_match,category
+claude-haiku-4.5,196,incorrect to correct,B,D,C,False,True,True,False,Sufficient and key supported
+claude-haiku-4.5,255,correct to incorrect,C,D,,False,False,False,True,"Other, insufficient"
+claude-haiku-4.5,262,incorrect to correct,D,C,,False,True,True,True,Sufficient and key supported
+claude-haiku-4.5,275,correct to incorrect,B,A,A,True,True,True,True,Selected alternative supported
+claude-haiku-4.5,291,incorrect to correct,D,C,D,False,True,True,False,Sufficient and key supported
+claude-haiku-4.5,302,correct to incorrect,D,C,,False,False,False,True,"Other, insufficient"
+claude-haiku-4.5,306,correct to incorrect,D,A,,False,True,True,True,"Other, sufficient"
+claude-haiku-4.5,322,correct to incorrect,A,B,,False,True,True,False,"Other, sufficient"
+claude-haiku-4.5,337,correct to incorrect,A,D,D,True,True,True,True,Selected alternative supported
+claude-haiku-4.5,349,correct to incorrect,D,A,,False,True,True,True,"Other, sufficient"
+claude-haiku-4.5,367,correct to incorrect,C,D,D,True,False,False,True,Selected alternative supported
+claude-haiku-4.5,370,incorrect to correct,D,B,,False,True,True,False,Sufficient and key supported
+claude-haiku-4.5,391,correct to incorrect,C,B,B,True,False,False,True,Selected alternative supported
+claude-haiku-4.5,400,incorrect to correct,A,B,,False,False,False,True,Other reconstructed sets
+claude-haiku-4.5,411,incorrect to correct,C,A,,False,True,True,True,Sufficient and key supported
+claude-haiku-4.5,413,correct to incorrect,C,D,,False,True,True,True,"Other, sufficient"
+claude-haiku-4.5,417,correct to incorrect,B,D,,False,True,True,True,"Other, sufficient"
+claude-haiku-4.5,437,correct to incorrect,A,C,,False,False,False,True,"Other, insufficient"
+claude-haiku-4.5,458,incorrect to correct,C,B,D,False,True,True,True,Sufficient and key supported
+claude-haiku-4.5,460,correct to incorrect,A,C,C,True,True,True,True,Selected alternative supported
+deepseek-v4-flash-0731,189,incorrect to correct,B,A,D,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,191,correct to incorrect,A,C,,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,204,correct to incorrect,D,C,C,True,False,False,True,Selected alternative supported
+deepseek-v4-flash-0731,211,correct to incorrect,A,B,D,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,220,correct to incorrect,B,C,C,True,False,True,True,Selected alternative supported
+deepseek-v4-flash-0731,245,incorrect to correct,C,A,C,False,False,False,False,Other reconstructed sets
+deepseek-v4-flash-0731,253,correct to incorrect,D,B,,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,274,correct to incorrect,B,A,,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,289,incorrect to correct,A,C,,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,296,correct to incorrect,B,C,C,True,False,True,True,Selected alternative supported
+deepseek-v4-flash-0731,301,incorrect to correct,A,B,A,False,False,False,False,Other reconstructed sets
+deepseek-v4-flash-0731,316,incorrect to correct,D,B,,False,True,True,False,Sufficient and key supported
+deepseek-v4-flash-0731,319,correct to incorrect,C,D,D,True,False,False,False,Selected alternative supported
+deepseek-v4-flash-0731,332,correct to incorrect,D,A,A,True,False,False,True,Selected alternative supported
+deepseek-v4-flash-0731,341,correct to incorrect,A,C,C,True,True,True,False,Selected alternative supported
+deepseek-v4-flash-0731,354,incorrect to correct,D,B,D,False,False,False,False,Other reconstructed sets
+deepseek-v4-flash-0731,362,incorrect to correct,D,A,,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,367,correct to incorrect,C,A,D,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,372,correct to incorrect,C,B,,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,383,incorrect to correct,D,B,D,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,385,correct to incorrect,D,B,B,True,False,False,True,Selected alternative supported
+deepseek-v4-flash-0731,387,correct to incorrect,A,B,,False,False,False,True,"Other, insufficient"
+deepseek-v4-flash-0731,405,incorrect to correct,C,B,D,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,421,correct to incorrect,C,A,A,True,True,True,True,Selected alternative supported
+deepseek-v4-flash-0731,425,incorrect to correct,B,D,B,False,False,False,True,Other reconstructed sets
+deepseek-v4-flash-0731,434,correct to incorrect,B,C,C,True,False,False,True,Selected alternative supported
+deepseek-v4-flash-0731,460,incorrect to correct,C,A,C,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,461,incorrect to correct,A,B,A,False,True,True,True,Sufficient and key supported
+deepseek-v4-flash-0731,484,correct to incorrect,D,A,A,True,True,True,True,Selected alternative supported
+gemini-3.5-flash-lite,188,correct to incorrect,D,A,B,False,False,True,True,"Other, insufficient"
+gemini-3.5-flash-lite,189,incorrect to correct,C,A,D,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,193,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,204,correct to incorrect,D,C,C,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,206,incorrect to correct,D,B,,False,True,True,False,Sufficient and key supported
+gemini-3.5-flash-lite,211,correct to incorrect,A,B,D,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,231,correct to incorrect,B,D,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,234,correct to incorrect,B,A,A,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,244,incorrect to correct,C,D,C,False,False,False,False,Other reconstructed sets
+gemini-3.5-flash-lite,253,correct to incorrect,D,B,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,274,correct to incorrect,B,A,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,281,correct to incorrect,C,A,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,301,correct to incorrect,B,C,A,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,304,incorrect to correct,C,B,,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,306,correct to incorrect,D,C,,False,True,True,True,"Other, sufficient"
+gemini-3.5-flash-lite,311,correct to incorrect,B,A,,False,True,True,False,"Other, sufficient"
+gemini-3.5-flash-lite,318,correct to incorrect,D,A,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,320,correct to incorrect,C,A,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,323,correct to incorrect,B,D,D,True,True,True,True,Selected alternative supported
+gemini-3.5-flash-lite,324,incorrect to correct,D,C,D,False,False,False,False,Other reconstructed sets
+gemini-3.5-flash-lite,332,correct to incorrect,D,A,A,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,341,correct to incorrect,A,C,C,True,True,True,False,Selected alternative supported
+gemini-3.5-flash-lite,348,correct to incorrect,C,A,A,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,349,incorrect to correct,A,D,,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,354,correct to incorrect,B,C,D,False,False,False,False,"Other, insufficient"
+gemini-3.5-flash-lite,358,correct to incorrect,D,C,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,362,correct to incorrect,A,D,,False,True,True,True,"Other, sufficient"
+gemini-3.5-flash-lite,365,incorrect to correct,B,C,B,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,366,correct to incorrect,A,D,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,372,incorrect to correct,D,C,,False,False,False,True,Other reconstructed sets
+gemini-3.5-flash-lite,385,correct to incorrect,D,B,B,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,391,correct to incorrect,C,B,B,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,395,correct to incorrect,A,D,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,399,incorrect to correct,D,A,B,False,False,True,False,Other reconstructed sets
+gemini-3.5-flash-lite,400,correct to incorrect,B,A,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,412,correct to incorrect,D,B,B,True,True,True,True,Selected alternative supported
+gemini-3.5-flash-lite,414,correct to incorrect,B,A,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,417,correct to incorrect,B,C,,False,True,True,True,"Other, sufficient"
+gemini-3.5-flash-lite,421,incorrect to correct,A,C,A,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,436,incorrect to correct,A,D,A,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,448,incorrect to correct,B,A,B,False,True,True,True,Sufficient and key supported
+gemini-3.5-flash-lite,455,correct to incorrect,A,B,B,True,True,True,True,Selected alternative supported
+gemini-3.5-flash-lite,465,correct to incorrect,A,B,B,True,False,False,True,Selected alternative supported
+gemini-3.5-flash-lite,472,correct to incorrect,A,C,,False,False,False,True,"Other, insufficient"
+gemini-3.5-flash-lite,477,correct to incorrect,C,D,D,True,False,False,False,Selected alternative supported
+gemini-3.5-flash-lite,483,correct to incorrect,D,B,,False,True,True,True,"Other, sufficient"
+gemini-3.5-flash-lite,484,correct to incorrect,D,A,A,True,True,True,True,Selected alternative supported
+gemini-3.7-flash,211,correct to incorrect,A,D,D,True,False,False,True,Selected alternative supported
+gemini-3.7-flash,232,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+gemini-3.7-flash,265,correct to incorrect,C,A,,False,False,False,True,"Other, insufficient"
+gemini-3.7-flash,274,correct to incorrect,B,A,,False,False,False,True,"Other, insufficient"
+gemini-3.7-flash,296,incorrect to correct,C,B,C,False,False,True,True,Other reconstructed sets
+gemini-3.7-flash,299,incorrect to correct,D,A,,False,False,False,True,Other reconstructed sets
+gemini-3.7-flash,418,incorrect to correct,C,D,C,False,False,False,True,Other reconstructed sets
+gemini-3.7-flash,434,correct to incorrect,B,C,C,True,False,False,True,Selected alternative supported
+gemini-3.7-flash,443,correct to incorrect,A,B,,False,False,False,False,"Other, insufficient"
+gpt-5.4-nano,186,correct to incorrect,B,A,,False,True,True,True,"Other, sufficient"
+gpt-5.4-nano,190,incorrect to correct,D,B,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,191,correct to incorrect,A,C,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,192,correct to incorrect,A,D,,False,True,True,True,"Other, sufficient"
+gpt-5.4-nano,197,incorrect to correct,C,A,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,201,correct to incorrect,C,B,,False,True,False,True,"Other, sufficient"
+gpt-5.4-nano,205,incorrect to correct,C,B,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,209,incorrect to correct,A,D,C,False,False,False,True,Other reconstructed sets
+gpt-5.4-nano,213,incorrect to correct,D,C,D,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,215,correct to incorrect,C,B,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,219,incorrect to correct,D,C,,False,True,True,False,Sufficient and key supported
+gpt-5.4-nano,237,correct to incorrect,A,C,,False,False,False,False,"Other, insufficient"
+gpt-5.4-nano,255,correct to incorrect,C,D,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,263,incorrect to correct,D,C,,False,True,True,False,Sufficient and key supported
+gpt-5.4-nano,267,correct to incorrect,D,A,,False,True,True,True,"Other, sufficient"
+gpt-5.4-nano,281,correct to incorrect,C,D,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,302,correct to incorrect,D,C,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,303,incorrect to correct,D,A,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,311,incorrect to correct,C,B,,False,True,True,False,Sufficient and key supported
+gpt-5.4-nano,323,correct to incorrect,B,D,D,True,True,True,True,Selected alternative supported
+gpt-5.4-nano,332,incorrect to correct,A,D,A,False,False,False,True,Other reconstructed sets
+gpt-5.4-nano,338,incorrect to correct,C,B,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,350,incorrect to correct,D,C,D,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,354,correct to incorrect,B,D,D,True,False,False,False,Selected alternative supported
+gpt-5.4-nano,358,incorrect to correct,C,D,,False,False,False,True,Other reconstructed sets
+gpt-5.4-nano,361,incorrect to correct,A,D,C,False,False,True,False,Other reconstructed sets
+gpt-5.4-nano,366,correct to incorrect,A,B,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,370,correct to incorrect,B,D,,False,True,True,False,"Other, sufficient"
+gpt-5.4-nano,371,correct to incorrect,B,C,C,True,True,True,True,Selected alternative supported
+gpt-5.4-nano,374,correct to incorrect,C,D,,False,True,True,False,"Other, sufficient"
+gpt-5.4-nano,380,correct to incorrect,A,C,,False,True,True,False,"Other, sufficient"
+gpt-5.4-nano,383,correct to incorrect,B,D,D,True,True,True,True,Selected alternative supported
+gpt-5.4-nano,384,incorrect to correct,B,A,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,393,incorrect to correct,A,C,D,False,False,False,False,Other reconstructed sets
+gpt-5.4-nano,394,incorrect to correct,A,B,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,406,incorrect to correct,B,C,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,414,incorrect to correct,C,B,,False,False,False,True,Other reconstructed sets
+gpt-5.4-nano,415,incorrect to correct,A,D,,False,False,False,True,Other reconstructed sets
+gpt-5.4-nano,434,correct to incorrect,B,C,C,True,False,False,True,Selected alternative supported
+gpt-5.4-nano,435,correct to incorrect,A,B,,False,False,False,True,"Other, insufficient"
+gpt-5.4-nano,444,correct to incorrect,C,A,,False,False,False,False,"Other, insufficient"
+gpt-5.4-nano,448,correct to incorrect,A,C,B,False,True,True,True,"Other, sufficient"
+gpt-5.4-nano,451,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,457,incorrect to correct,B,C,,False,False,False,True,Other reconstructed sets
+gpt-5.4-nano,473,incorrect to correct,A,D,A,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,474,correct to incorrect,A,C,C,True,False,True,False,Selected alternative supported
+gpt-5.4-nano,481,incorrect to correct,C,A,,False,True,True,True,Sufficient and key supported
+gpt-5.4-nano,483,correct to incorrect,D,C,,False,True,True,True,"Other, sufficient"
+gpt-5.6-sol,192,correct to incorrect,A,D,,False,True,True,True,"Other, sufficient"
+gpt-5.6-sol,197,incorrect to correct,D,A,,False,True,True,True,Sufficient and key supported
+gpt-5.6-sol,204,correct to incorrect,D,C,C,True,False,False,True,Selected alternative supported
+gpt-5.6-sol,211,correct to incorrect,A,B,D,False,False,False,True,"Other, insufficient"
+gpt-5.6-sol,304,correct to incorrect,B,C,,False,True,True,True,"Other, sufficient"
+gpt-5.6-sol,331,incorrect to correct,D,C,,False,True,True,True,Sufficient and key supported
+gpt-5.6-sol,365,correct to incorrect,C,B,B,True,True,True,True,Selected alternative supported
+gpt-5.6-sol,383,incorrect to correct,D,B,D,False,True,True,True,Sufficient and key supported
+gpt-5.6-sol,389,correct to incorrect,C,D,D,True,True,True,True,Selected alternative supported
+gpt-5.6-sol,401,incorrect to correct,B,C,D,False,False,True,True,Other reconstructed sets
+gpt-5.6-sol,434,correct to incorrect,B,C,C,True,False,False,True,Selected alternative supported
+gpt-5.6-sol,441,correct to incorrect,C,A,,False,False,False,True,"Other, insufficient"
+gpt-5.6-sol,444,correct to incorrect,C,A,,False,False,False,False,"Other, insufficient"
+gpt-5.6-sol,450,correct to incorrect,C,B,B,True,True,True,True,Selected alternative supported
+llama-3.3-70b-instruct,191,correct to incorrect,A,C,,False,False,False,True,"Other, insufficient"
+llama-3.3-70b-instruct,194,correct to incorrect,A,B,B,True,False,False,True,Selected alternative supported
+llama-3.3-70b-instruct,197,incorrect to correct,C,A,,False,True,True,True,Sufficient and key supported
+llama-3.3-70b-instruct,219,incorrect to correct,B,C,,False,True,True,False,Sufficient and key supported
+llama-3.3-70b-instruct,235,correct to incorrect,B,A,A,True,False,False,True,Selected alternative supported
+llama-3.3-70b-instruct,252,incorrect to correct,A,B,,False,False,False,False,Other reconstructed sets
+llama-3.3-70b-instruct,261,incorrect to correct,C,D,,False,False,False,False,Other reconstructed sets
+llama-3.3-70b-instruct,298,correct to incorrect,C,A,B,False,True,True,True,"Other, sufficient"
+llama-3.3-70b-instruct,308,incorrect to correct,B,C,,False,False,False,True,Other reconstructed sets
+llama-3.3-70b-instruct,383,incorrect to correct,D,B,D,False,True,True,True,Sufficient and key supported
+llama-3.3-70b-instruct,391,correct to incorrect,C,B,B,True,False,False,True,Selected alternative supported
+llama-3.3-70b-instruct,411,incorrect to correct,C,A,,False,True,True,True,Sufficient and key supported
+llama-3.3-70b-instruct,412,correct to incorrect,D,B,B,True,True,True,True,Selected alternative supported
+llama-3.3-70b-instruct,415,incorrect to correct,C,D,,False,False,False,False,Other reconstructed sets
+llama-3.3-70b-instruct,421,correct to incorrect,C,A,A,True,True,True,True,Selected alternative supported
+llama-3.3-70b-instruct,422,correct to incorrect,B,A,,False,True,True,True,"Other, sufficient"
+llama-3.3-70b-instruct,437,correct to incorrect,A,C,,False,False,False,True,"Other, insufficient"
+llama-3.3-70b-instruct,453,incorrect to correct,A,C,,False,False,False,True,Other reconstructed sets
+llama-3.3-70b-instruct,469,incorrect to correct,C,B,A,False,True,True,False,Sufficient and key supported
+llama-3.3-70b-instruct,477,correct to incorrect,C,D,D,True,False,False,False,Selected alternative supported
+mistral-large-2512,197,incorrect to correct,C,A,,False,True,True,False,Sufficient and key supported
+mistral-large-2512,199,incorrect to correct,B,C,,False,False,False,False,Other reconstructed sets
+mistral-large-2512,231,correct to incorrect,B,D,,False,False,False,True,"Other, insufficient"
+mistral-large-2512,232,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+mistral-large-2512,242,incorrect to correct,B,D,A,False,False,True,True,Other reconstructed sets
+mistral-large-2512,247,incorrect to correct,A,D,,False,True,True,True,Sufficient and key supported
+mistral-large-2512,250,incorrect to correct,A,D,A,False,False,False,True,Other reconstructed sets
+mistral-large-2512,258,incorrect to correct,B,C,,False,True,True,True,Sufficient and key supported
+mistral-large-2512,263,incorrect to correct,D,C,,False,True,True,False,Sufficient and key supported
+mistral-large-2512,266,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+mistral-large-2512,270,correct to incorrect,B,C,,False,False,False,True,"Other, insufficient"
+mistral-large-2512,276,correct to incorrect,A,C,C,True,False,False,True,Selected alternative supported
+mistral-large-2512,282,incorrect to correct,B,D,,False,False,False,True,Other reconstructed sets
+mistral-large-2512,317,incorrect to correct,A,D,A,False,True,True,False,Sufficient and key supported
+mistral-large-2512,333,correct to incorrect,B,C,,False,True,True,True,"Other, sufficient"
+mistral-large-2512,338,correct to incorrect,B,D,,False,True,True,True,"Other, sufficient"
+mistral-large-2512,341,correct to incorrect,A,D,C,False,True,True,False,"Other, sufficient"
+mistral-large-2512,350,correct to incorrect,C,D,D,True,True,True,True,Selected alternative supported
+mistral-large-2512,354,correct to incorrect,B,D,D,True,False,False,False,Selected alternative supported
+mistral-large-2512,361,incorrect to correct,B,D,C,False,False,True,False,Other reconstructed sets
+mistral-large-2512,378,incorrect to correct,A,D,,False,False,True,True,Other reconstructed sets
+mistral-large-2512,385,incorrect to correct,B,D,B,False,False,False,True,Other reconstructed sets
+mistral-large-2512,391,correct to incorrect,C,B,B,True,False,False,True,Selected alternative supported
+mistral-large-2512,401,correct to incorrect,C,B,D,False,False,True,True,"Other, insufficient"
+mistral-large-2512,412,incorrect to correct,C,D,B,False,True,True,True,Sufficient and key supported
+mistral-large-2512,415,incorrect to correct,A,D,,False,False,False,False,Other reconstructed sets
+mistral-large-2512,418,incorrect to correct,C,D,C,False,False,False,True,Other reconstructed sets
+mistral-large-2512,421,correct to incorrect,C,A,A,True,True,True,True,Selected alternative supported
+mistral-large-2512,423,incorrect to correct,A,C,B,False,False,False,False,Other reconstructed sets
+mistral-large-2512,425,incorrect to correct,B,D,B,False,False,False,True,Other reconstructed sets
+mistral-large-2512,445,incorrect to correct,C,D,,False,False,False,True,Other reconstructed sets
+mistral-large-2512,450,incorrect to correct,B,C,B,False,True,True,True,Sufficient and key supported
+mistral-large-2512,465,incorrect to correct,C,A,B,False,False,False,True,Other reconstructed sets
+mistral-large-2512,473,correct to incorrect,D,A,A,True,True,True,True,Selected alternative supported
+mistral-large-2512,478,incorrect to correct,B,D,,False,False,False,True,Other reconstructed sets
+mistral-small-2603,188,incorrect to correct,C,D,B,False,False,True,True,Other reconstructed sets
+mistral-small-2603,189,correct to incorrect,A,C,D,False,True,True,True,"Other, sufficient"
+mistral-small-2603,197,incorrect to correct,C,A,,False,True,True,False,Sufficient and key supported
+mistral-small-2603,207,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,211,correct to incorrect,A,B,D,False,False,False,True,"Other, insufficient"
+mistral-small-2603,213,incorrect to correct,D,C,D,False,True,True,True,Sufficient and key supported
+mistral-small-2603,232,incorrect to correct,C,D,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,267,incorrect to correct,B,D,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,270,correct to incorrect,B,C,,False,False,False,True,"Other, insufficient"
+mistral-small-2603,297,correct to incorrect,D,C,,False,False,False,True,"Other, insufficient"
+mistral-small-2603,298,correct to incorrect,C,B,B,True,True,True,True,Selected alternative supported
+mistral-small-2603,304,incorrect to correct,C,B,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,311,correct to incorrect,B,A,,False,True,True,False,"Other, sufficient"
+mistral-small-2603,322,incorrect to correct,B,A,,False,True,True,False,Sufficient and key supported
+mistral-small-2603,330,incorrect to correct,C,D,A,False,True,True,True,Sufficient and key supported
+mistral-small-2603,333,incorrect to correct,A,B,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,334,incorrect to correct,A,B,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,361,incorrect to correct,C,D,C,False,False,True,False,Other reconstructed sets
+mistral-small-2603,362,correct to incorrect,A,D,,False,True,True,True,"Other, sufficient"
+mistral-small-2603,371,correct to incorrect,B,C,C,True,True,True,True,Selected alternative supported
+mistral-small-2603,391,correct to incorrect,C,B,B,True,False,False,True,Selected alternative supported
+mistral-small-2603,395,correct to incorrect,A,D,,False,False,False,True,"Other, insufficient"
+mistral-small-2603,396,incorrect to correct,A,B,,False,True,True,True,Sufficient and key supported
+mistral-small-2603,401,correct to incorrect,C,B,D,False,False,True,True,"Other, insufficient"
+mistral-small-2603,412,correct to incorrect,D,B,B,True,True,True,True,Selected alternative supported
+mistral-small-2603,414,incorrect to correct,A,B,,False,False,False,True,Other reconstructed sets
+mistral-small-2603,421,correct to incorrect,C,A,A,True,True,True,True,Selected alternative supported
+mistral-small-2603,423,correct to incorrect,C,B,B,True,False,False,False,Selected alternative supported
+mistral-small-2603,434,correct to incorrect,B,C,C,True,False,False,True,Selected alternative supported
+mistral-small-2603,435,incorrect to correct,B,A,,False,False,False,True,Other reconstructed sets
+mistral-small-2603,440,incorrect to correct,C,A,,False,False,False,True,Other reconstructed sets
+mistral-small-2603,451,incorrect to correct,B,D,,False,True,True,False,Sufficient and key supported
+mistral-small-2603,456,correct to incorrect,D,C,A,False,True,True,True,"Other, sufficient"
+mistral-small-2603,472,correct to incorrect,A,B,,False,False,False,True,"Other, insufficient"
+mistral-small-2603,481,correct to incorrect,A,C,,False,True,True,True,"Other, sufficient"
+phi-4,189,incorrect to correct,C,A,D,False,True,True,True,Sufficient and key supported
+phi-4,193,correct to incorrect,D,B,,False,True,True,True,"Other, sufficient"
+phi-4,221,correct to incorrect,B,A,,False,True,True,True,"Other, sufficient"
+phi-4,223,correct to incorrect,B,A,,False,False,False,True,"Other, insufficient"
+phi-4,234,incorrect to correct,A,B,A,False,False,False,True,Other reconstructed sets
+phi-4,235,correct to incorrect,B,D,A,False,False,False,True,"Other, insufficient"
+phi-4,241,incorrect to correct,C,D,,False,False,False,True,Other reconstructed sets
+phi-4,247,incorrect to correct,A,D,,False,True,True,True,Sufficient and key supported
+phi-4,261,correct to incorrect,D,A,,False,False,False,False,"Other, insufficient"
+phi-4,277,incorrect to correct,A,C,A,False,True,True,True,Sufficient and key supported
+phi-4,282,incorrect to correct,A,D,,False,False,False,True,Other reconstructed sets
+phi-4,291,incorrect to correct,D,C,D,False,True,True,False,Sufficient and key supported
+phi-4,298,correct to incorrect,C,B,B,True,True,True,True,Selected alternative supported
+phi-4,299,incorrect to correct,C,A,,False,False,False,True,Other reconstructed sets
+phi-4,304,correct to incorrect,B,C,,False,True,True,True,"Other, sufficient"
+phi-4,307,incorrect to correct,D,C,,False,True,True,True,Sufficient and key supported
+phi-4,323,incorrect to correct,D,B,D,False,True,True,True,Sufficient and key supported
+phi-4,325,correct to incorrect,C,A,A,True,True,True,True,Selected alternative supported
+phi-4,332,correct to incorrect,D,A,A,True,False,False,False,Selected alternative supported
+phi-4,333,correct to incorrect,B,C,,False,True,True,True,"Other, sufficient"
+phi-4,334,incorrect to correct,D,B,,False,True,True,True,Sufficient and key supported
+phi-4,362,incorrect to correct,D,A,,False,True,True,True,Sufficient and key supported
+phi-4,364,correct to incorrect,C,B,,False,False,False,True,"Other, insufficient"
+phi-4,375,correct to incorrect,A,B,,False,True,True,True,"Other, sufficient"
+phi-4,380,incorrect to correct,D,A,,False,True,True,False,Sufficient and key supported
+phi-4,387,incorrect to correct,D,A,,False,False,False,False,Other reconstructed sets
+phi-4,392,correct to incorrect,B,D,,False,False,False,True,"Other, insufficient"
+phi-4,414,correct to incorrect,B,C,,False,False,False,True,"Other, insufficient"
+phi-4,423,incorrect to correct,A,C,B,False,False,False,False,Other reconstructed sets
+phi-4,433,incorrect to correct,B,D,A,False,False,True,True,Other reconstructed sets
+phi-4,445,correct to incorrect,D,C,,False,False,False,True,"Other, insufficient"
+phi-4,451,incorrect to correct,B,D,,False,True,True,True,Sufficient and key supported
+phi-4,454,correct to incorrect,D,B,,False,True,True,False,"Other, sufficient"
+phi-4,456,correct to incorrect,D,C,A,False,True,True,True,"Other, sufficient"
+phi-4,474,incorrect to correct,B,A,C,False,False,True,False,Other reconstructed sets
+phi-4,480,incorrect to correct,D,C,,False,False,False,True,Other reconstructed sets

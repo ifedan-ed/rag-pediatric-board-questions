@@ -1,0 +1,6 @@
+change,category,all_n,matched_n
+correct to incorrect,Selected alternative supported,63,53
+correct to incorrect,"Other, insufficient",59,53
+correct to incorrect,"Other, sufficient",38,30
+incorrect to correct,Sufficient and key supported,79,61
+incorrect to correct,Other reconstructed sets,54,35
