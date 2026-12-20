@@ -1,0 +1,8 @@
+fig1_rev2.png
+Accuracy with and without retrieval across 300 questions per model. The difference (Δ pp) is retrieval accuracy minus direct accuracy in percentage points. RAG denotes retrieval-augmented generation.
+
+fig2_rev2.png
+Changes in correctness across 300 questions per model. Left bars count correct answers that became incorrect. Right bars count incorrect answers that became correct. P values are from two-sided exact McNemar tests with Bonferroni adjustment for 10 comparisons.
+
+fig3_rev2.png
+Model inference cost in US dollars per 1000 correct answers on a logarithmic scale. Each value equals 1000 times the total billed inference cost divided by the number correct for that model and condition. Ratios divide retrieval cost by direct cost using unrounded values. RAG denotes retrieval-augmented generation.

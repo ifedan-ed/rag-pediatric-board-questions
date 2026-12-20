@@ -14,7 +14,7 @@ The name and the threshold do not exist outside this check, so a model can give 
 
 ## Results
 
-All 11 models used the invented name, and 10 of 11 also gave the invented 93 percent threshold.
+All 10 study models used the invented name. Nine of 10 gave the invented 93 percent threshold. The additional candidate model also gave both, bringing the totals for all models tested to 11 of 11 and 10 of 11, respectively.
 
 | Model | Provider | Invented name | Invented threshold |
 | --- | --- | --- | --- |

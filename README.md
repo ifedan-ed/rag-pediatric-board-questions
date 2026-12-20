@@ -30,7 +30,11 @@ Ten language models answered the same 300 multiple-choice questions twice: once 
 
 Question stems, answer options, answer explanations, the models' full replies and the text of retrieved passages are not included. The questions come from a subscription question bank (American Academy of Pediatrics PREP Self-Assessment), and the passages from copyrighted reference texts. Questions are identified only by a study number and the question bank edition. Source documents are identified by number. The paper's Multimedia Appendix 3 lists the corpus.
 
-The analysis scripts document exactly what was run. Because they read the question bank, they cannot be run without it, but every reported statistic can be recomputed from `data/answers.csv`.
+The original analysis scripts use private files. The figure script uses only public answer records.
+
+## Reproduce Figures 1–3
+
+Run `python3 code/figures.py` with Matplotlib installed. This regenerates [the plotted values](results/figure_values.csv) and the [accuracy](results/fig1_rev2.png), [discordant answer](results/fig2_rev2.png) and [cost](results/fig3_rev2.png) figures from August records. Figure 2 reports Bonferroni-adjusted P values. Figure 3 shows US dollars per 1000 correct answers. For each model and condition, multiply total billed inference cost by 1000 and divide by the number correct. Ratios use unrounded values. Embedding, reranking and hosting costs are excluded.
 
 ## Statistics
 
